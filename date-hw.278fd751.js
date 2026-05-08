@@ -1,0 +1,2 @@
+document.querySelector(".heading");let e=document.querySelector("[data-value='days']"),t=document.querySelector("[data-value='hours']"),o=document.querySelector("[data-value='mins']"),a=document.querySelector("[data-value='secs']"),n=new Date(2026,5,1),r=setInterval(()=>{let l=n-new Date;if(l<=0)return void clearInterval(r);let u=Math.floor(l/864e5),c=Math.floor(l%864e5/36e5),d=Math.floor(l%36e5/6e4),v=Math.floor(l%6e4/1e3);e.textContent=u,t.textContent=c,o.textContent=d,a.textContent=v},1e3);
+//# sourceMappingURL=date-hw.278fd751.js.map
